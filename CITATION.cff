@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "ADHD Brain Activity Classification (fMRI + Demographics)"
+authors:
+  - family-names: Arif
+    given-names: Hammad
+keywords:
+  - ADHD
+  - fMRI
+  - functional connectome
+  - machine learning
+  - fairness
+  - explainability
+  - SHAP
+  - NHS
+license: MIT
+version: "1.0.0"
+date-released: "2025-08-13"

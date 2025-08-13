@@ -1,0 +1,8 @@
+# Minimal, unpinned; pin in production if needed
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+shap
+tensorflow>=2.12

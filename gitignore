@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_convert*
+*.ipynb~
+
+# Data & large artifacts (keep raw data out of git)
+data/
+!data/README.md
+*.csv
+*.xlsx
+*.zip
+*.gz
+*.pth
+*.h5
+*.hdf5
+
+# Results (track selectively)
+results/
+!results/.gitkeep
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+desktop.ini
